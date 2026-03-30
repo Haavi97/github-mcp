@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "github-context": {
+      "command": "node",
+      "args": ["path_to_repo/dist/index.js"],
+      "env": {
+        "GITHUB_TOKEN": "ghp_your_token_here"
+      }
+    }
+  }
+}
